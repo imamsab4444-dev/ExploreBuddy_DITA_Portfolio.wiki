@@ -6,11 +6,6 @@ Welcome to the ExploreBuddy_DITA_Portfolio wiki!
     Bengaluru, India • imamsab4444@gmail.com • +91-7411807341  
     [LinkedIn](https://www.linkedin.com/in/imamsab-nadaf-83a30a197)
   </div>
-  <div>
-    ![QR Code](QR_CODE_IMAGE)  
-    *Scan to view GitHub Portfolio*
-  </div>
-</div>
 
 ---
 
